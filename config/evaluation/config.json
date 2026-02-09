@@ -1,0 +1,32 @@
+{
+  "model": [
+    {
+      "name": "my-model"
+    }
+  ],
+  "dataset": [
+    {
+      "name": "mmlu",
+      "metrics": [
+        "first_token_accuracy",
+        "single_choice_accuracy",
+        "perplexity",
+        "ppl_score"
+      ]
+    },
+    {
+      "name": "gsm",
+      "metrics": [
+        "gsm_accuracy",
+        "math_equivalence"
+      ]
+    },
+    {
+      "name": "ceval",
+      "metrics": [
+        "first_token_accuracy",
+        "single_choice_accuracy"
+      ]
+    }
+  ]
+}

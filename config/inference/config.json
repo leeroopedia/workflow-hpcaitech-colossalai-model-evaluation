@@ -1,0 +1,49 @@
+{
+  "model": [
+    {
+      "name": "my-model",
+      "model_class": "HuggingFaceCausalLM",
+      "parameters": {
+        "path": "/path/to/your/model",
+        "model_max_length": 4096,
+        "tokenizer_path": "/path/to/your/model",
+        "tokenizer_kwargs": {
+          "trust_remote_code": true
+        },
+        "peft_path": null,
+        "model_kwargs": {
+          "torch_dtype": "bfloat16",
+          "trust_remote_code": true
+        },
+        "prompt_template": "plain",
+        "batch_size": 8
+      }
+    }
+  ],
+  "dataset": [
+    {
+      "name": "mmlu",
+      "dataset_class": "MMLUDataset",
+      "debug": false,
+      "few_shot": true,
+      "path": "/path/to/mmlu/data",
+      "save_path": "results/datasets/mmlu.json"
+    },
+    {
+      "name": "gsm",
+      "dataset_class": "GSMDataset",
+      "debug": false,
+      "few_shot": true,
+      "path": "/path/to/gsm8k/data",
+      "save_path": "results/datasets/gsm.json"
+    },
+    {
+      "name": "ceval",
+      "dataset_class": "CEvalDataset",
+      "debug": false,
+      "few_shot": true,
+      "path": "/path/to/ceval/data",
+      "save_path": "results/datasets/ceval.json"
+    }
+  ]
+}
